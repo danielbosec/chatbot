@@ -7,18 +7,28 @@
     function calculation(gender, height, weight){
         let BMI = parseInt(weight / (height ** 2));
         if ((BMI < 20.7 && gender === 'M') || (BMI < 19.1 && gender === 'F')){
-            return console.log("Too low");}
-                else if ((((BMI >= 20.7 && BMI <= 26.4) && gender === 'M') || ((BMI >= 19.1 && BMI <= 25.8) && gender === 'F'))){
-                    return console.log("Ideal");}
-                        else if ((((BMI >= 26.5 && BMI <= 27.8) && gender === 'M') || ((BMI >= 25.9 && BMI <= 27.3) && gender === 'F'))){
-                            return console.log("A little above normal");}
-                                else if ((((BMI >= 27.9 && BMI <= 31.1) && gender === 'M') || ((BMI >= 27.4 && BMI <= 32.2) && gender === 'F'))){
-                                    return console.log("High");}
-                                            else if ((((BMI >= 31.2 && BMI <= 45.3) && gender === 'M') || ((BMI >= 32.3 && BMI <= 44.7) && gender === 'F'))){
-                                                return console.log("Too High");}
-                                                        else {return console.log("Extremely high");}
+            return console.log("Too low");
         }
-
+        else 
+            if ((((BMI >= 20.7 && BMI <= 26.4) && gender === 'M') || ((BMI >= 19.1 && BMI <= 25.8) && gender === 'F'))){
+                    return console.log("Ideal");
+            }
+            else 
+                if ((((BMI >= 26.5 && BMI <= 27.8) && gender === 'M') || ((BMI >= 25.9 && BMI <= 27.3) && gender === 'F'))){
+                    return console.log("A little above normal");
+                }
+                else 
+                    if ((((BMI >= 27.9 && BMI <= 31.1) && gender === 'M') || ((BMI >= 27.4 && BMI <= 32.2) && gender === 'F'))){
+                        return console.log("High");
+                    }
+                    else 
+                        if ((((BMI >= 31.2 && BMI <= 45.3) && gender === 'M') || ((BMI >= 32.3 && BMI <= 44.7) && gender === 'F'))){
+                            return console.log("Too High");
+                        }
+                        else {
+                            return console.log("Extremely high");
+                        }
+        }
 
 let name = 'Bot';
 let age = 2025;
@@ -38,17 +48,18 @@ let r7 = prompt('remainder by 7');
 let guessAge = parseInt((r3 * 70 + r5 * 21 + r7 * 15) % 105);
 console.log('Your age is',guessAge);
 console.log ('What is your BMI');
-do {
-let height = prompt('Enter your height (ex. 1.53)');
-let weight = prompt('Enter your weight (ex. 85)');
-do{
-gender = prompt('Enter your gender (M/F)');}
-while ((gender != 'M') && (gender != 'F'));
-console.log (gender + " height: " + height + " weight: " + weight);
-calculation(gender, height, weight);
-bmiAgain = prompt('Want to do BMI again? (Y/N)');
-}
-while(bmiAgain === 'Y');
+    do {
+    let height = prompt('Enter your height (ex. 1.53)');
+    let weight = prompt('Enter your weight (ex. 85)');
+
+        do {
+            gender = prompt('Enter your gender (M/F)');
+        } while ((gender != 'M') && (gender != 'F'));
+        
+    console.log (gender + " height: " + height + " weight: " + weight);
+    calculation(gender, height, weight);
+    bmiAgain = prompt('Want to do BMI again? (Y/N)');
+    } while(bmiAgain === 'Y');
         
         </script>
 
