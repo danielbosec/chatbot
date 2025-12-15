@@ -48,10 +48,11 @@ let r7 = prompt('remainder by 7');
 let guessAge = parseInt((r3 * 70 + r5 * 21 + r7 * 15) % 105);
 console.log('Your age is',guessAge);
 console.log ('What is your BMI');
-    do {
+            
+do {
     let height = prompt('Enter your height (ex. 1.53)');
     let weight = prompt('Enter your weight (ex. 85)');
-
+    
         do {
             gender = prompt('Enter your gender (M/F)');
         } while ((gender != 'M') && (gender != 'F'));
@@ -59,7 +60,7 @@ console.log ('What is your BMI');
     console.log (gender + " height: " + height + " weight: " + weight);
     calculation(gender, height, weight);
     bmiAgain = prompt('Want to do BMI again? (Y/N)');
-    } while(bmiAgain === 'Y');
+} while(bmiAgain === 'Y');
         
         </script>
 
@@ -71,3 +72,4 @@ console.log ('What is your BMI');
     </body>
     
 </html>
+
