@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <script>
+
+    function calculation(gender, height, weight){
+        let BMI = parseInt(weight / (height ** 2));
+        if ((BMI < 20.7 && gender === 'M') || (BMI < 19.1 && gender === 'F')){
+            return console.log("Too low");}
+                else if ((((BMI >= 20.7 && BMI <= 26.4) && gender === 'M') || ((BMI >= 19.1 && BMI <= 25.8) && gender === 'F'))){
+                    return console.log("Ideal");}
+                        else if ((((BMI >= 26.5 && BMI <= 27.8) && gender === 'M') || ((BMI >= 25.9 && BMI <= 27.3) && gender === 'F'))){
+                            return console.log("A little above normal");}
+                                else if ((((BMI >= 27.9 && BMI <= 31.1) && gender === 'M') || ((BMI >= 27.4 && BMI <= 32.2) && gender === 'F'))){
+                                    return console.log("High");}
+                                            else if ((((BMI >= 31.2 && BMI <= 45.3) && gender === 'M') || ((BMI >= 32.3 && BMI <= 44.7) && gender === 'F'))){
+                                                return console.log("Too High");}
+                                                        else {return console.log("Extremely high");}
+        }
+
+
+let name = 'Bot';
+let age = 2025;
+let gender = "";
+let bmiAgain = "";
+
+console.log('Hi. I am',name);
+console.log('I was created in',age);
+console.log('State your name');
+let username = prompt('Your name is');
+console.log('Thank you for your input,',username);
+console.log('I will guess your age');
+console.log('Enter remainders of dividing your age by 3, 5 and 7');
+let r3 = prompt('remainder by 3');
+let r5 = prompt('remainder by 5');
+let r7 = prompt('remainder by 7');
+let guessAge = parseInt((r3 * 70 + r5 * 21 + r7 * 15) % 105);
+console.log('Your age is',guessAge);
+console.log ('What is your BMI');
+do {
+let height = prompt('Enter your height (ex. 1.53)');
+let weight = prompt('Enter your weight (ex. 85)');
+do{
+gender = prompt('Enter your gender (M/F)');}
+while ((gender != 'M') && (gender != 'F'));
+console.log (gender + " height: " + height + " weight: " + weight);
+calculation(gender, height, weight);
+bmiAgain = prompt('Want to do BMI again? (Y/N)');
+}
+while(bmiAgain === 'Y');
+        
+        </script>
+
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+
+    <body>
+
+    </body>
+    
+</html>
